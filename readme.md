@@ -150,4 +150,4 @@ open index.html
 
 ## License
 
-This project is **open-source** and available under the **MIT License**. Feel free to use, modify, and distribute with proper attribution.
+This project is for academic purposes only.
