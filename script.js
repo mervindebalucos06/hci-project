@@ -1,4 +1,4 @@
 function toggleMenu() {
-    let menu = document.getElementById("navMenu");
-    menu.classList.toggle("show");
+    const nav = document.getElementById("navMenu");
+    nav.classList.toggle("show");
 }
